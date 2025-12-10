@@ -1,4 +1,4 @@
-````markdown
+
 # 📚 Manga Translator Ultimate (Modular Edition)
 
 **Manga Translator Ultimate** adalah aplikasi penerjemah komik otomatis berbasis desktop yang menggunakan kekuatan **Google Gemini Vision AI** untuk membaca dan menerjemahkan teks dalam gambar.
@@ -12,7 +12,7 @@
 -   **Anti-Limit System:** Penanganan otomatis error `429 Quota Exceeded` dengan mekanisme *auto-retry*.
 -   **Overlay Text:** Menimpa teks asli dengan hasil terjemahan langsung di atas gambar.
 
----
+
 
 ## 📂 Struktur Proyek
 
@@ -32,7 +32,6 @@ Manga_Translator/
     └── utils.py           # Fungsi bantuan (Resize gambar, load file)
 ````
 
------
 
 Versi ini telah di-refactor menggunakan **Struktur Modular**, memisahkan logika AI, OCR, dan Tampilan (GUI) agar kode lebih rapi, mudah dibaca, dan mudah dikembangkan.
 
