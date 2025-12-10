@@ -3,14 +3,6 @@
 
 **Manga Translator Ultimate** adalah aplikasi penerjemah komik otomatis berbasis desktop yang menggunakan kekuatan **Google Gemini Vision AI** untuk membaca dan menerjemahkan teks dalam gambar.
 
-Versi ini telah di-refactor menggunakan **Struktur Modular**, memisahkan logika AI, OCR, dan Tampilan (GUI) agar kode lebih rapi, mudah dibaca, dan mudah dikembangkan.
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
-![AI](https://img.shields.io/badge/AI-Google%20Gemini-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
-
----
-
 ## 🌟 Fitur Utama
 
 -   **Modular Architecture:** Kode terstruktur rapi (Clean Code) memisahkan *backend* dan *frontend*.
@@ -41,6 +33,12 @@ Manga_Translator/
 ````
 
 -----
+
+Versi ini telah di-refactor menggunakan **Struktur Modular**, memisahkan logika AI, OCR, dan Tampilan (GUI) agar kode lebih rapi, mudah dibaca, dan mudah dikembangkan.
+
+[![Python](https://img.shields.io/badge/Python-3.10%2B-blue)](https://python.org)
+[![AI](https://img.shields.io/badge/AI-Google%20Gemini-orange)](https://ai.google.dev/)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 ## ⚙️ Persyaratan Sistem
 
@@ -133,4 +131,5 @@ Dibuat menggunakan:
 *Happy Reading & Scanlating\!* 🚀
 
 ```
+Kaguya Empress
 ```
