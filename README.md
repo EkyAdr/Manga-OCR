@@ -18,7 +18,7 @@
 
 Berikut adalah struktur folder proyek ini:
 
-```text
+```
 Manga_Translator/
 │
 ├── main.py                # Entry Point (Jalankan file ini)
